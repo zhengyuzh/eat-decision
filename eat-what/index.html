@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>今天吃啥决策机</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <h1>🍜 今天吃啥决策机</h1>
+  <div class="container">
+    <div class="options">
+      <label>选择餐别：</label><br>
+      <div class="select-wrapper">
+        <select id="mealType">
+          <option value="早餐">早餐</option>
+          <option value="午餐">午餐</option>
+          <option value="晚餐">晚餐</option>
+          <option value="小吃">小吃</option>
+        </select>
+      </div>
+
+      <br><br>
+      <label>选择困难等级：</label><br>
+      <label><input type="radio" name="level" value="1" checked> 一般困难（推荐1个）</label><br>
+      <label><input type="radio" name="level" value="2"> 严重困难（推荐2个）</label><br>
+      <label><input type="radio" name="level" value="3"> 究极困难（推荐3个）</label>
+    </div>
+
+    <button onclick="recommend()">开始推荐</button>
+    <button id="retryBtn" onclick="retry()">🎲 再来一次</button>
+
+    <div class="result" id="result">🍱 等你选择中...</div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
